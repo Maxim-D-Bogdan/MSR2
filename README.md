@@ -1,3 +1,3 @@
 # IoT energy consumption simulation scripts
 
-M. Dumitru-Bogdan
+Developed by Maxim Dumitru Bogdan under the supervision of Prof. Salar Sefati.
